@@ -1,9 +1,21 @@
+### Task Post
+
+```
+{
+  name: 'Do Dishes',
+  category: 'Errands',
+  done: false,
+}
+```
+
+### Task List
 ```
 {
   id: '3526b2ec-7ad8-4c31-8405-9c37412b5d29',
-  tasks: [
+  categories: [
     {
-      Work: [
+      id: '3526b2ec-7ad8-4c31-8405-9c37412b5d29',
+      tasks: [
         {
           name: 'some task name',
           description: 'some description',
